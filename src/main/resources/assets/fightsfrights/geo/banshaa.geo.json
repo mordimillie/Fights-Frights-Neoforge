@@ -17,6 +17,27 @@
 					"rotation": [0, 180, 0]
 				},
 				{
+					"name": "glow",
+					"pivot": [0, 20, 0],
+					"rotation": [0, 180, 0]
+				},
+				{
+					"name": "Jaw2",
+					"parent": "glow",
+					"pivot": [0, 16, -8],
+					"cubes": [
+						{"origin": [-8, 10, -13], "size": [16, 13, 19], "uv": [61, 96]}
+					]
+				},
+				{
+					"name": "Head2",
+					"parent": "glow",
+					"pivot": [0, 16, -8],
+					"cubes": [
+						{"origin": [-11, 13, -12], "size": [22, 17, 20], "inflate": 0.01, "uv": [45, 91]}
+					]
+				},
+				{
 					"name": "Jaw",
 					"parent": "Whole",
 					"pivot": [0, 16, -8],

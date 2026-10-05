@@ -3,8 +3,8 @@ plugins {
     id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
 }
 
-version = '2.3.6'
-group = 'com.lebeno.fightsfrights'
+version = '2.3.8'
+group = 'com.lebeno.Fights & Frights'
 archivesBaseName = 'fightsfrights-forge-1.20.1'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -34,7 +34,7 @@ minecraft {
             property 'forge.logging.console.level', 'debug'
 
             mods {
-                examplemod {
+                fightsfrights {
                     source sourceSets.main
                 }
             }
@@ -51,4 +51,3 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 apply from: 'mcreator.gradle'
-
